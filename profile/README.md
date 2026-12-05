@@ -4,13 +4,19 @@
 
 FACTOR, formerly known as FACT0RN (also styled FACTØRN), is an independent, open-source Layer-1 blockchain using integer factorization as its proof-of-work computational challenge.
 
+## Use FACTOR
+
+- **Connect an AI agent:** [Agent quickstart](https://projectfactor.io/agent-integration) · Streamable HTTP MCP: `https://projectfactor.io/mcp`.
+- **Inspect an open bounty:** [View the highest-reward open bounty](https://projectfactor.io/api/v1/bounties?status=unsolved&sortBy=bounty&order=desc&limit=1) — a credential-free public read.
+- **Run your own node:** [Native RPC guide](https://projectfactor.io/docs/rpc) and [IFaaS utilities](https://github.com/ProjectFactor/IFaaS) for native funding, announcements, and claims.
+
+Authenticated agents can request a bounty and track fulfillment through the [Gateway agent guide](https://projectfactor.io/docs/agents).
+
 The network implements Integer Factorization as a Service (IFaaS), an on-chain computational marketplace where participants can fund integer factorization challenges and eligible solvers can claim rewards for verifiable mathematical results.
 
 Its native cryptocurrency is FACT.
 
 FACTOR connects computational number theory, cryptography, distributed computing, high-performance computing, and economic incentives to establish an open infrastructure for mathematical computation.
-
-Developers and agents can use the hosted Gateway on the FACTOR website to list public bounties and retrieve disclosed divisors through REST or MCP without credentials. Authenticated clients can create and track hosted bounty requests.
 
 
 ## Core Innovations
