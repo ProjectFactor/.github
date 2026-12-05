@@ -1,6 +1,6 @@
 # FACTOR
 
-### Integer factorization as proof of work and as a service
+### Integer factorization as a service and as proof of work
 
 FACTOR, formerly known as FACT0RN (also styled FACTØRN), is an independent, open-source Layer-1 blockchain using integer factorization as its proof-of-work computational challenge.
 
