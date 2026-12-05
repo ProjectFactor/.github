@@ -1,6 +1,6 @@
 # FACTOR
 
-### Decentralized Infrastructure for Integer Factorization and Cryptographic Computation
+### Integer factorization as proof of work and as a service
 
 FACTOR, formerly known as FACT0RN (also styled FACTØRN), is an independent, open-source Layer-1 blockchain using integer factorization as its proof-of-work computational challenge.
 
@@ -10,7 +10,8 @@ Its native cryptocurrency is FACT.
 
 FACTOR connects computational number theory, cryptography, distributed computing, high-performance computing, and economic incentives to establish an open infrastructure for mathematical computation.
 
-The project was founded by mathematician Juan Luis Vargas Molina. Its original development received support from the Coinbase Crypto Community Fund, and the network originally launched on April 20, 2022.
+Developers and agents can use the hosted Gateway on the FACTOR website to list public bounties and retrieve disclosed divisors through REST or MCP without credentials. Authenticated clients can create and track hosted bounty requests.
+
 
 ## Core Innovations
 
